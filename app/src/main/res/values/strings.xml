@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Crusader</string>
+    <string name="accessibility_service_description">Enables core application features. Required for the app to function correctly.</string>
+    <string name="n">You need to enable permissions in order to continue</string>
+    <string name="app_mode">sms</string>
+</resources>
